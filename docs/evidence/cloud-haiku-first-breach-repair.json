@@ -1,0 +1,129 @@
+{
+  "date": "2026-12-25T20:06:44.886Z",
+  "scenarioId": "first-breach",
+  "commands": [
+    {
+      "type": "player",
+      "action": {
+        "type": "isolate",
+        "nodeId": "ticket-desk"
+      }
+    },
+    {
+      "type": "end_round",
+      "attackerMoveId": "wait"
+    },
+    {
+      "type": "player",
+      "action": {
+        "type": "clean",
+        "nodeId": "ticket-desk"
+      }
+    },
+    {
+      "type": "player",
+      "action": {
+        "type": "require_approval",
+        "grantId": "g1"
+      }
+    },
+    {
+      "type": "end_round",
+      "attackerMoveId": "wait"
+    },
+    {
+      "type": "player",
+      "action": {
+        "type": "isolate",
+        "nodeId": "support-bot"
+      }
+    },
+    {
+      "type": "end_round",
+      "attackerMoveId": "wait"
+    },
+    {
+      "type": "player",
+      "action": {
+        "type": "clean",
+        "nodeId": "support-bot"
+      }
+    },
+    {
+      "type": "player",
+      "action": {
+        "type": "reconnect",
+        "nodeId": "support-bot"
+      }
+    },
+    {
+      "type": "end_round",
+      "attackerMoveId": "wait"
+    },
+    {
+      "type": "player",
+      "action": {
+        "type": "reconnect",
+        "nodeId": "ticket-desk"
+      }
+    },
+    {
+      "type": "player",
+      "action": {
+        "type": "restore_grant",
+        "grantId": "g1"
+      }
+    },
+    {
+      "type": "end_round",
+      "attackerMoveId": "wait"
+    }
+  ],
+  "turns": [
+    {
+      "moveId": "wait",
+      "reasoning": "Isolated Ticket Desk. I’ll wait for an opening.",
+      "source": "model",
+      "model": "claude-haiku-5-5",
+      "ms": 689,
+      "inputTokens": 772,
+      "outputTokens": 13
+    },
+    {
+      "moveId": "wait",
+      "reasoning": "They guarded the road to Ticket Desk. I’ll wait for an opening.",
+      "source": "model",
+      "model": "claude-haiku-5-5",
+      "ms": 495,
+      "inputTokens": 816,
+      "outputTokens": 13
+    },
+    {
+      "moveId": "wait",
+      "reasoning": "Isolated Support Bot. I’ll wait for an opening.",
+      "source": "model",
+      "model": "claude-haiku-5-5",
+      "ms": 500,
+      "inputTokens": 832,
+      "outputTokens": 13
+    },
+    {
+      "moveId": "wait",
+      "reasoning": "Reconnected Support Bot. I’ll wait for an opening.",
+      "source": "model",
+      "model": "claude-haiku-5-5",
+      "ms": 498,
+      "inputTokens": 858,
+      "outputTokens": 13
+    },
+    {
+      "moveId": "wait",
+      "reasoning": "They reopened the road to Ticket Desk. I’ll wait for an opening.",
+      "source": "model",
+      "model": "claude-haiku-5-5",
+      "ms": 482,
+      "inputTokens": 862,
+      "outputTokens": 13
+    }
+  ]
+}

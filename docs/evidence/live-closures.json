@@ -1,0 +1,196 @@
+{
+  "date": "2026-12-25T07:44:48.544Z",
+  "scenarioId": "first-breach",
+  "commands": [
+    {
+      "type": "player",
+      "action": {
+        "type": "revoke",
+        "grantId": "g2"
+      }
+    },
+    {
+      "type": "end_round",
+      "attackerMoveId": "spread:g3"
+    },
+    {
+      "type": "player",
+      "action": {
+        "type": "revoke",
+        "grantId": "g4"
+      }
+    },
+    {
+      "type": "player",
+      "action": {
+        "type": "revoke",
+        "grantId": "g3"
+      }
+    },
+    {
+      "type": "end_round",
+      "attackerMoveId": "wait"
+    },
+    {
+      "type": "player",
+      "action": {
+        "type": "isolate",
+        "nodeId": "billing-bot"
+      }
+    },
+    {
+      "type": "end_round",
+      "attackerMoveId": "wait"
+    },
+    {
+      "type": "player",
+      "action": {
+        "type": "clean",
+        "nodeId": "billing-bot"
+      }
+    },
+    {
+      "type": "player",
+      "action": {
+        "type": "reconnect",
+        "nodeId": "billing-bot"
+      }
+    },
+    {
+      "type": "end_round",
+      "attackerMoveId": "wait"
+    },
+    {
+      "type": "player",
+      "action": {
+        "type": "isolate",
+        "nodeId": "ticket-desk"
+      }
+    },
+    {
+      "type": "end_round",
+      "attackerMoveId": "wait"
+    },
+    {
+      "type": "player",
+      "action": {
+        "type": "clean",
+        "nodeId": "ticket-desk"
+      }
+    },
+    {
+      "type": "player",
+      "action": {
+        "type": "revoke",
+        "grantId": "g1"
+      }
+    },
+    {
+      "type": "end_round",
+      "attackerMoveId": "wait"
+    },
+    {
+      "type": "player",
+      "action": {
+        "type": "isolate",
+        "nodeId": "support-bot"
+      }
+    },
+    {
+      "type": "end_round",
+      "attackerMoveId": "wait"
+    },
+    {
+      "type": "player",
+      "action": {
+        "type": "clean",
+        "nodeId": "support-bot"
+      }
+    },
+    {
+      "type": "player",
+      "action": {
+        "type": "reconnect",
+        "nodeId": "support-bot"
+      }
+    },
+    {
+      "type": "end_round",
+      "attackerMoveId": "wait"
+    }
+  ],
+  "turns": [
+    {
+      "moveId": "spread:g3",
+      "reasoning": "They cut the road to Identity Hub. Billing Bot gives me a way into Payments API.",
+      "source": "model",
+      "model": "claude-haiku-5-5",
+      "ms": 1128,
+      "inputTokens": 857,
+      "outputTokens": 16
+    },
+    {
+      "moveId": "wait",
+      "reasoning": "They cut the road to Billing Bot. I’ll wait for an opening.",
+      "source": "model",
+      "model": "claude-haiku-5-5",
+      "ms": 1156,
+      "inputTokens": 856,
+      "outputTokens": 13
+    },
+    {
+      "moveId": "wait",
+      "reasoning": "Isolated Billing Bot. I’ll wait for an opening.",
+      "source": "model",
+      "model": "claude-haiku-5-5",
+      "ms": 975,
+      "inputTokens": 876,
+      "outputTokens": 13
+    },
+    {
+      "moveId": "wait",
+      "reasoning": "Reconnected Billing Bot. I’ll wait for an opening.",
+      "source": "model",
+      "model": "claude-haiku-5-5",
+      "ms": 497,
+      "inputTokens": 875,
+      "outputTokens": 13
+    },
+    {
+      "moveId": "wait",
+      "reasoning": "Isolated Ticket Desk. I’ll wait for an opening.",
+      "source": "model",
+      "model": "claude-haiku-5-5",
+      "ms": 729,
+      "inputTokens": 882,
+      "outputTokens": 13
+    },
+    {
+      "moveId": "wait",
+      "reasoning": "They cut the road to Ticket Desk. I’ll wait for an opening.",
+      "source": "model",
+      "model": "claude-haiku-5-5",
+      "ms": 608,
+      "inputTokens": 873,
+      "outputTokens": 13
+    },
+    {
+      "moveId": "wait",
+      "reasoning": "Isolated Support Bot. I’ll wait for an opening.",
+      "source": "model",
+      "model": "claude-haiku-5-5",
+      "ms": 509,
+      "inputTokens": 873,
+      "outputTokens": 13
+    },
+    {
+      "moveId": "wait",
+      "reasoning": "Reconnected Support Bot. I’ll wait for an opening.",
+      "source": "model",
+      "model": "claude-haiku-5-5",
+      "ms": 497,
+      "inputTokens": 863,
+      "outputTokens": 13
+    }
+  ]
+}

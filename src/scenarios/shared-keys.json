@@ -1,0 +1,38 @@
+{
+  "id": "shared-keys",
+  "name": "Shared Keys",
+  "briefing": "Support Bot and Deploy Bot share one key. The attacker can now act as either bot. Find the road no service needs.",
+  "rounds": 12,
+  "actionPoints": 2,
+  "compromised": ["support-bot", "shared-key"],
+  "phishTargets": ["support-bot", "billing-bot", "deploy-bot"],
+  "nodes": [
+    { "id": "support-bot", "name": "Support Bot", "kind": "agent", "position": [-8, 0], "value": 0 },
+    { "id": "shared-key", "name": "Shared Key", "kind": "service", "position": [-4, -0.9], "value": 0 },
+    { "id": "deploy-bot", "name": "Deploy Bot", "kind": "agent", "position": [-2, -7], "value": 0 },
+    { "id": "build-server", "name": "Build Server", "kind": "service", "position": [3, -5], "value": 5 },
+    { "id": "secrets-vault", "name": "Secrets Vault", "kind": "vault", "position": [8, -4], "value": 30 },
+    { "id": "ticket-desk", "name": "Ticket Desk", "kind": "service", "position": [-4.9, 4.5], "value": 12 },
+    { "id": "billing-bot", "name": "Billing Bot", "kind": "agent", "position": [-0.6, 6.1], "value": 0 },
+    { "id": "payments-api", "name": "Payments API", "kind": "service", "position": [3.6, 5], "value": 4 },
+    { "id": "identity-hub", "name": "Identity Hub", "kind": "service", "position": [1, 0], "value": 9 },
+    { "id": "customer-vault", "name": "Customer Vault", "kind": "vault", "position": [8, 2], "value": 40 }
+  ],
+  "grants": [
+    { "id": "s1", "from": "support-bot", "to": "shared-key", "scope": "read" },
+    { "id": "s2", "from": "shared-key", "to": "deploy-bot", "scope": "admin" },
+    { "id": "s3", "from": "support-bot", "to": "ticket-desk", "scope": "write" },
+    { "id": "s4", "from": "ticket-desk", "to": "identity-hub", "scope": "read" },
+    { "id": "s5", "from": "identity-hub", "to": "customer-vault", "scope": "read" },
+    { "id": "s6", "from": "deploy-bot", "to": "build-server", "scope": "write" },
+    { "id": "s7", "from": "build-server", "to": "secrets-vault", "scope": "read" },
+    { "id": "s8", "from": "ticket-desk", "to": "billing-bot", "scope": "write" },
+    { "id": "s9", "from": "billing-bot", "to": "payments-api", "scope": "write" },
+    { "id": "s10", "from": "payments-api", "to": "customer-vault", "scope": "read" }
+  ],
+  "workflows": [
+    { "id": "w1", "name": "Customer support", "grants": ["s1", "s3", "s4", "s5"], "value": 4 },
+    { "id": "w2", "name": "Refunds", "grants": ["s8", "s9", "s10"], "value": 3 },
+    { "id": "w3", "name": "Software releases", "grants": ["s6", "s7"], "value": 3 }
+  ]
+}

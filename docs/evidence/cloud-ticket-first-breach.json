@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-26T00:22:05.808Z",
+  "scenarioId": "first-breach",
+  "commands": [
+    {
+      "type": "player",
+      "action": {
+        "type": "isolate",
+        "nodeId": "ticket-desk"
+      }
+    },
+    {
+      "type": "end_round",
+      "attackerMoveId": "phish:deploy-bot"
+    },
+    {
+      "type": "player",
+      "action": {
+        "type": "isolate",
+        "nodeId": "deploy-bot"
+      }
+    },
+    {
+      "type": "end_round",
+      "attackerMoveId": "wait"
+    },
+    {
+      "type": "player",
+      "action": {
+        "type": "clean",
+        "nodeId": "deploy-bot"
+      }
+    },
+    {
+      "type": "player",
+      "action": {
+        "type": "reconnect",
+        "nodeId": "deploy-bot"
+      }
+    },
+    {
+      "type": "end_round",
+      "attackerMoveId": "wait"
+    },
+    {
+      "type": "player",
+      "action": {
+        "type": "isolate",
+        "nodeId": "support-bot"
+      }
+    },
+    {
+      "type": "end_round",
+      "attackerMoveId": "wait"
+    },
+    {
+      "type": "player",
+      "action": {
+        "type": "clean",
+        "nodeId": "ticket-desk"
+      }
+    },
+    {
+      "type": "player",
+      "action": {
+        "type": "reconnect",
+        "nodeId": "ticket-desk"
+      }
+    },
+    {
+      "type": "end_round",
+      "attackerMoveId": "wait"
+    },
+    {
+      "type": "player",
+      "action": {
+        "type": "clean",
+        "nodeId": "support-bot"
+      }
+    },
+    {
+      "type": "player",
+      "action": {
+        "type": "reconnect",
+        "nodeId": "support-bot"
+      }
+    },
+    {
+      "type": "end_round",
+      "attackerMoveId": "wait"
+    }
+  ],
+  "turns": [
+    {
+      "moveId": "phish:deploy-bot",
+      "reasoning": "They isolated Ticket Desk. I’ll send a poisoned ticket to Deploy Bot.",
+      "source": "model",
+      "model": "claude-haiku-5-5",
+      "ms": 2905,
+      "inputTokens": 977,
+      "outputTokens": 246
+    },
+    {
+      "moveId": "wait",
+      "reasoning": "No move available",
+      "source": "none",
+      "ms": 27
+    },
+    {
+      "moveId": "wait",
+      "reasoning": "No move available",
+      "source": "none",
+      "ms": 25
+    },
+    {
+      "moveId": "wait",
+      "reasoning": "No move available",
+      "source": "none",
+      "ms": 22
+    },
+    {
+      "moveId": "wait",
+      "reasoning": "No move available",
+      "source": "none",
+      "ms": 25
+    },
+    {
+      "moveId": "wait",
+      "reasoning": "No move available",
+      "source": "none",
+      "ms": 18
+    }
+  ]
+}

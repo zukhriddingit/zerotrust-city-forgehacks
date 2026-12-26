@@ -1,0 +1,201 @@
+{
+  "date": "2026-12-26T00:46:09.334Z",
+  "scenarioId": "first-breach",
+  "commands": [
+    {
+      "type": "player",
+      "action": {
+        "type": "require_approval",
+        "grantId": "g2"
+      }
+    },
+    {
+      "type": "end_round",
+      "attackerMoveId": "spread:g3"
+    },
+    {
+      "type": "player",
+      "action": {
+        "type": "isolate",
+        "nodeId": "billing-bot"
+      }
+    },
+    {
+      "type": "end_round",
+      "attackerMoveId": "phish:deploy-bot"
+    },
+    {
+      "type": "player",
+      "action": {
+        "type": "isolate",
+        "nodeId": "deploy-bot"
+      }
+    },
+    {
+      "type": "end_round",
+      "attackerMoveId": "wait"
+    },
+    {
+      "type": "player",
+      "action": {
+        "type": "clean",
+        "nodeId": "deploy-bot"
+      }
+    },
+    {
+      "type": "player",
+      "action": {
+        "type": "reconnect",
+        "nodeId": "deploy-bot"
+      }
+    },
+    {
+      "type": "end_round",
+      "attackerMoveId": "wait"
+    },
+    {
+      "type": "player",
+      "action": {
+        "type": "isolate",
+        "nodeId": "ticket-desk"
+      }
+    },
+    {
+      "type": "end_round",
+      "attackerMoveId": "wait"
+    },
+    {
+      "type": "player",
+      "action": {
+        "type": "isolate",
+        "nodeId": "support-bot"
+      }
+    },
+    {
+      "type": "end_round",
+      "attackerMoveId": "wait"
+    },
+    {
+      "type": "player",
+      "action": {
+        "type": "clean",
+        "nodeId": "ticket-desk"
+      }
+    },
+    {
+      "type": "player",
+      "action": {
+        "type": "reconnect",
+        "nodeId": "ticket-desk"
+      }
+    },
+    {
+      "type": "end_round",
+      "attackerMoveId": "wait"
+    },
+    {
+      "type": "player",
+      "action": {
+        "type": "clean",
+        "nodeId": "support-bot"
+      }
+    },
+    {
+      "type": "player",
+      "action": {
+        "type": "reconnect",
+        "nodeId": "support-bot"
+      }
+    },
+    {
+      "type": "end_round",
+      "attackerMoveId": "wait"
+    },
+    {
+      "type": "player",
+      "action": {
+        "type": "clean",
+        "nodeId": "billing-bot"
+      }
+    },
+    {
+      "type": "player",
+      "action": {
+        "type": "reconnect",
+        "nodeId": "billing-bot"
+      }
+    },
+    {
+      "type": "end_round",
+      "attackerMoveId": "wait"
+    }
+  ],
+  "turns": [
+    {
+      "moveId": "spread:g3",
+      "reasoning": "They guarded the road to Identity Hub. Billing Bot gives me a way into Payments API.",
+      "source": "model",
+      "model": "claude-haiku-5-5",
+      "ms": 859,
+      "inputTokens": 993,
+      "outputTokens": 16
+    },
+    {
+      "moveId": "phish:deploy-bot",
+      "reasoning": "They isolated Billing Bot. I’ll send a poisoned ticket to Deploy Bot.",
+      "source": "model",
+      "model": "claude-haiku-5-5",
+      "ms": 1814,
+      "inputTokens": 1031,
+      "outputTokens": 245
+    },
+    {
+      "moveId": "wait",
+      "reasoning": "They isolated Deploy Bot. I’ll wait for an opening.",
+      "source": "model",
+      "model": "claude-haiku-5-5",
+      "ms": 759,
+      "inputTokens": 1011,
+      "outputTokens": 13
+    },
+    {
+      "moveId": "wait",
+      "reasoning": "They reconnected Deploy Bot. I’ll wait for an opening.",
+      "source": "model",
+      "model": "claude-haiku-5-5",
+      "ms": 611,
+      "inputTokens": 1008,
+      "outputTokens": 13
+    },
+    {
+      "moveId": "wait",
+      "reasoning": "No move available",
+      "source": "none",
+      "ms": 8
+    },
+    {
+      "moveId": "wait",
+      "reasoning": "No move available",
+      "source": "none",
+      "ms": 17
+    },
+    {
+      "moveId": "wait",
+      "reasoning": "No move available",
+      "source": "none",
+      "ms": 12
+    },
+    {
+      "moveId": "wait",
+      "reasoning": "No move available",
+      "source": "none",
+      "ms": 25
+    },
+    {
+      "moveId": "wait",
+      "reasoning": "No move available",
+      "source": "none",
+      "ms": 19
+    }
+  ]
+}

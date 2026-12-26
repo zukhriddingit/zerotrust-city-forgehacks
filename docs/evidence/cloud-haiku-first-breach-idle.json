@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-25T20:05:37.624Z",
+  "scenarioId": "first-breach",
+  "commands": [
+    {
+      "type": "end_round",
+      "attackerMoveId": "spread:g2"
+    },
+    {
+      "type": "end_round",
+      "attackerMoveId": "spread:g6"
+    },
+    {
+      "type": "end_round",
+      "attackerMoveId": "steal:customer-vault"
+    },
+    {
+      "type": "end_round",
+      "attackerMoveId": "steal:identity-hub"
+    },
+    {
+      "type": "end_round",
+      "attackerMoveId": "spread:g7"
+    },
+    {
+      "type": "end_round",
+      "attackerMoveId": "spread:g8"
+    },
+    {
+      "type": "end_round",
+      "attackerMoveId": "spread:g9"
+    },
+    {
+      "type": "end_round",
+      "attackerMoveId": "steal:secrets-vault"
+    }
+  ],
+  "turns": [
+    {
+      "moveId": "spread:g2",
+      "reasoning": "Identity Hub gives me a way into Customer Vault.",
+      "source": "model",
+      "model": "claude-haiku-5-5",
+      "ms": 696,
+      "inputTokens": 869,
+      "outputTokens": 16
+    },
+    {
+      "moveId": "spread:g6",
+      "reasoning": "Customer Vault gives me a way into Payments API.",
+      "source": "model",
+      "model": "claude-haiku-5-5",
+      "ms": 502,
+      "inputTokens": 1017,
+      "outputTokens": 16
+    },
+    {
+      "moveId": "steal:customer-vault",
+      "reasoning": "I’ll take the records from Customer Vault while I can.",
+      "source": "model",
+      "model": "claude-haiku-5-5",
+      "ms": 685,
+      "inputTokens": 1095,
+      "outputTokens": 19
+    },
+    {
+      "moveId": "steal:identity-hub",
+      "reasoning": "I’ll take the records from Identity Hub while I can.",
+      "source": "model",
+      "model": "claude-haiku-5-5",
+      "ms": 796,
+      "inputTokens": 1061,
+      "outputTokens": 19
+    },
+    {
+      "moveId": "spread:g7",
+      "reasoning": "Deploy Bot gives me a way into Build Server.",
+      "source": "model",
+      "model": "claude-haiku-5-5",
+      "ms": 1285,
+      "inputTokens": 1028,
+      "outputTokens": 195
+    },
+    {
+      "moveId": "spread:g8",
+      "reasoning": "Build Server gives me a way into Secrets Vault.",
+      "source": "model",
+      "model": "claude-haiku-5-5",
+      "ms": 675,
+      "inputTokens": 1049,
+      "outputTokens": 16
+    },
+    {
+      "moveId": "spread:g9",
+      "reasoning": "I’ll move from Build Server into Secrets Vault.",
+      "source": "model",
+      "model": "claude-haiku-5-5",
+      "ms": 584,
+      "inputTokens": 1120,
+      "outputTokens": 16
+    },
+    {
+      "moveId": "steal:secrets-vault",
+      "reasoning": "I’ll take the records from Secrets Vault while I can.",
+      "source": "model",
+      "model": "claude-haiku-5-5",
+      "ms": 1517,
+      "inputTokens": 1124,
+      "outputTokens": 125
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "date": "2026-12-26T00:22:20.464Z",
+  "scenarioId": "shared-keys",
+  "commands": [
+    {
+      "type": "player",
+      "action": {
+        "type": "revoke",
+        "grantId": "s2"
+      }
+    },
+    {
+      "type": "player",
+      "action": {
+        "type": "require_approval",
+        "grantId": "s3"
+      }
+    },
+    {
+      "type": "end_round",
+      "attackerMoveId": "phish:billing-bot"
+    },
+    {
+      "type": "player",
+      "action": {
+        "type": "isolate",
+        "nodeId": "billing-bot"
+      }
+    },
+    {
+      "type": "end_round",
+      "attackerMoveId": "wait"
+    },
+    {
+      "type": "player",
+      "action": {
+        "type": "clean",
+        "nodeId": "billing-bot"
+      }
+    },
+    {
+      "type": "player",
+      "action": {
+        "type": "reconnect",
+        "nodeId": "billing-bot"
+      }
+    },
+    {
+      "type": "end_round",
+      "attackerMoveId": "spread:s3"
+    },
+    {
+      "type": "player",
+      "action": {
+        "type": "isolate",
+        "nodeId": "support-bot"
+      }
+    },
+    {
+      "type": "end_round",
+      "attackerMoveId": "wait"
+    },
+    {
+      "type": "player",
+      "action": {
+        "type": "clean",
+        "nodeId": "support-bot"
+      }
+    },
+    {
+      "type": "player",
+      "action": {
+        "type": "reconnect",
+        "nodeId": "support-bot"
+      }
+    },
+    {
+      "type": "end_round",
+      "attackerMoveId": "wait"
+    },
+    {
+      "type": "player",
+      "action": {
+        "type": "isolate",
+        "nodeId": "shared-key"
+      }
+    },
+    {
+      "type": "end_round",
+      "attackerMoveId": "wait"
+    },
+    {
+      "type": "player",
+      "action": {
+        "type": "clean",
+        "nodeId": "shared-key"
+      }
+    },
+    {
+      "type": "player",
+      "action": {
+        "type": "reconnect",
+        "nodeId": "shared-key"
+      }
+    },
+    {
+      "type": "end_round",
+      "attackerMoveId": "wait"
+    }
+  ],
+  "turns": [
+    {
+      "moveId": "phish:billing-bot",
+      "reasoning": "They guarded the road to Ticket Desk. I’ll send a poisoned ticket to Billing Bot.",
+      "source": "model",
+      "model": "claude-haiku-5-5",
+      "ms": 3183,
+      "inputTokens": 1131,
+      "outputTokens": 417
+    },
+    {
+      "moveId": "wait",
+      "reasoning": "They isolated Billing Bot. I’ll wait for an opening.",
+      "source": "model",
+      "model": "claude-haiku-5-5",
+      "ms": 1100,
+      "inputTokens": 1013,
+      "outputTokens": 13
+    },
+    {
+      "moveId": "spread:s3",
+      "reasoning": "They reconnected Billing Bot. I’ll try the guard at Ticket Desk.",
+      "source": "model",
+      "model": "claude-haiku-5-5",
+      "ms": 596,
+      "inputTokens": 1040,
+      "outputTokens": 16
+    },
+    {
+      "moveId": "wait",
+      "reasoning": "No move available",
+      "source": "none",
+      "ms": 24
+    },
+    {
+      "moveId": "wait",
+      "reasoning": "No move available",
+      "source": "none",
+      "ms": 17
+    },
+    {
+      "moveId": "wait",
+      "reasoning": "No move available",
+      "source": "none",
+      "ms": 20
+    },
+    {
+      "moveId": "wait",
+      "reasoning": "No move available",
+      "source": "none",
+      "ms": 23
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "date": "2026-12-25T20:06:58.207Z",
+  "scenarioId": "shared-keys",
+  "commands": [
+    {
+      "type": "player",
+      "action": {
+        "type": "revoke",
+        "grantId": "s2"
+      }
+    },
+    {
+      "type": "player",
+      "action": {
+        "type": "require_approval",
+        "grantId": "s3"
+      }
+    },
+    {
+      "type": "end_round",
+      "attackerMoveId": "wait"
+    },
+    {
+      "type": "player",
+      "action": {
+        "type": "isolate",
+        "nodeId": "support-bot"
+      }
+    },
+    {
+      "type": "end_round",
+      "attackerMoveId": "wait"
+    },
+    {
+      "type": "player",
+      "action": {
+        "type": "clean",
+        "nodeId": "support-bot"
+      }
+    },
+    {
+      "type": "player",
+      "action": {
+        "type": "reconnect",
+        "nodeId": "support-bot"
+      }
+    },
+    {
+      "type": "end_round",
+      "attackerMoveId": "wait"
+    },
+    {
+      "type": "player",
+      "action": {
+        "type": "isolate",
+        "nodeId": "shared-key"
+      }
+    },
+    {
+      "type": "end_round",
+      "attackerMoveId": "wait"
+    },
+    {
+      "type": "player",
+      "action": {
+        "type": "clean",
+        "nodeId": "shared-key"
+      }
+    },
+    {
+      "type": "player",
+      "action": {
+        "type": "reconnect",
+        "nodeId": "shared-key"
+      }
+    },
+    {
+      "type": "end_round",
+      "attackerMoveId": "wait"
+    }
+  ],
+  "turns": [
+    {
+      "moveId": "wait",
+      "reasoning": "They guarded the road to Ticket Desk. I’ll wait for an opening.",
+      "source": "model",
+      "model": "claude-haiku-5-5",
+      "ms": 789,
+      "inputTokens": 920,
+      "outputTokens": 13
+    },
+    {
+      "moveId": "wait",
+      "reasoning": "Isolated Support Bot. I’ll wait for an opening.",
+      "source": "model",
+      "model": "claude-haiku-5-5",
+      "ms": 479,
+      "inputTokens": 850,
+      "outputTokens": 13
+    },
+    {
+      "moveId": "wait",
+      "reasoning": "Reconnected Support Bot. I’ll wait for an opening.",
+      "source": "model",
+      "model": "claude-haiku-5-5",
+      "ms": 460,
+      "inputTokens": 876,
+      "outputTokens": 13
+    },
+    {
+      "moveId": "wait",
+      "reasoning": "Isolated Shared Key. I’ll wait for an opening.",
+      "source": "model",
+      "model": "claude-haiku-5-5",
+      "ms": 453,
+      "inputTokens": 895,
+      "outputTokens": 13
+    },
+    {
+      "moveId": "wait",
+      "reasoning": "Reconnected Shared Key. I’ll wait for an opening.",
+      "source": "model",
+      "model": "claude-haiku-5-5",
+      "ms": 512,
+      "inputTokens": 868,
+      "outputTokens": 13
+    }
+  ]
+}
