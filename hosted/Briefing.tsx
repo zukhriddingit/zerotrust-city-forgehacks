@@ -28,6 +28,7 @@ export function Briefing({ game, preview, step, fly, skip }: GuideProps) {
         </div>
         <p>{alternative?.text ?? (step === 2 ? "Add a checkpoint. A human blocks the attacker, but customers wait longer for replies." :
           "Billing Bot is still in reach. End the round to see where the attacker goes.")}</p>
+        {step === 3 && !alternative && <p className="cost-note"><b>In real life</b>, a checkpoint only works if the person checks each request.</p>}
       </> : <>
         <h2>Protect 10,000 shoppers</h2>
         <p>You run security for an online shop. A fake request hijacked its AI Support Bot and Ticket Desk. Block this path to private records.</p>

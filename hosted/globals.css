@@ -30,7 +30,7 @@ p {margin:11px 0}
 article {padding:0 20px 14px;overflow:auto;min-height:155px;font-size:14px}
 .log-heading {position:sticky;top:0;background:#102a31;padding:15px 0 9px;color:#f2c380;border-bottom:1px solid #668080}
 .entry {padding:10px 0;border-bottom:1px dashed #577579}
-.entry .stamp {color:#9fead4;margin:6px 0;font-size:11px}
+.entry .stamp {color:#9fead4;margin:6px 0;font-size:12px}
 footer {grid-area:foot;border-top:2px solid #b79259;font-size:13px}
 footer b {font-size:14px}
 .warn {color:#ffba8a}
@@ -45,10 +45,10 @@ section :focus-visible {outline:3px solid #953918;outline-offset:2px}
 @media(max-height:780px) {
   .entry {padding:8px 0}
 }
-.ticket-warning {margin:8px 0 0;color:#84251c;font-size:12.5px;font-weight:700}
+.ticket-warning {margin:8px 0 0;color:#84251c;font-size:13px;font-weight:700}
 .entry[data-event="phish"] b {color:#ffba8a}
 .opponent {min-width:176px;border-left:1px solid #b79259;padding-left:16px;font-size:12px}
-.opponent .stamp {color:#ffda9d;font-size:11px}
+.opponent .stamp {color:#ffda9d;font-size:12px}
 .opponent b {font-size:16px;line-height:1.25}
 @media(max-width:1320px) {
   header {gap:8px;padding:0 12px}
@@ -163,6 +163,11 @@ dialog :focus-visible {outline-color:#953918}
 
 /* The Sites panel can be much narrower than a desktop browser. */
 body {font-size:16px}
+/* Keep Next level in view under the end report on a short laptop screen. */
+@media(max-height:790px) and (min-width:911px) {
+  section>[role=status]>p {font-size:14px;margin:6px 0}
+  section>[role=status]>h2 {margin:8px 0 4px}
+}
 .mission {justify-content:center}
 select, section select {
   appearance:none; padding-right:30px !important;

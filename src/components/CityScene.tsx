@@ -166,7 +166,7 @@ export default function CityScene({ flight, onFirstFrame, markRoute, fly }: Scen
         dpr={[1, 1.5]}
         gl={{ antialias: true }}
         onPointerMissed={() => select(null)}
-        fallback={<p>Choose a building or road from the list to play.</p>}
+        fallback={<p>Choose a building or bridge from the list to play.</p>}
       >
         <FlightRig {...{ view, stops, target, still, labels, markRoute }} />
         <Board key={game.scenario.id} still={still} />

@@ -42,7 +42,7 @@ export function Incident({ game, commands, children }: { game: GameState; comman
       <p><b>Most costly action</b> · {mostExpensive ?
         <>Round {mostExpensive.round} · {mostExpensive.text}. {effects.join(". ")}.</> :
         "No action reduced work."}</p>
-      <p><b>For real AI tools</b> · Give each bot its own account and only the permissions its job needs. Require a person to approve risky actions like issuing refunds.</p>
+      <p><b>For real AI tools</b> · Give each bot its own account and only the permissions its job needs. Require a person to check and approve risky actions like issuing refunds. Approving without reading protects nothing.</p>
       <button className="primary" onClick={() => details.current?.close()}>Back to results</button>
     </dialog>
   </>;

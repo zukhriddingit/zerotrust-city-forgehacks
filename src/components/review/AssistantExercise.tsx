@@ -29,6 +29,7 @@ export function AssistantExercise() {
           <ul>{[...missing, ...extra].map(p => <li key={p.id}>
             <b>{p.required ? "Add" : "Remove"} · {p.label}.</b> {p.consequence}
           </li>)}</ul>}
+        {ready && <p><b>Now yours.</b> Think of an AI tool you use. Which permission could you turn off today?</p>}
       </div>}
     </div>
     <small>Practice only. No real accounts, data or score changes.</small>

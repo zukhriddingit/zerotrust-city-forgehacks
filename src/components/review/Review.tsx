@@ -6,33 +6,49 @@ import { WhatIf } from "./WhatIf";
 import { AssistantExercise } from "./AssistantExercise";
 import styles from "./review.module.css";
 
+const pages = ["Attacker moves", "What if?", "AI practice"] as const;
+type Page = typeof pages[number];
+
+// The three decisions the game practises, phrased for a tool the player might really use.
+const questions = [
+  "What does it need to do this job?",
+  "What could a fake message make it do?",
+  "Which actions should wait for a person?",
+];
+
 type Props = { scenario: Scenario; commands: Command[]; attacks: AttackerResponse[]; finished?: boolean };
 
 export function Review(props: Props) {
   const dialog = useRef<HTMLDialogElement>(null);
-  const [open, setOpen] = useState(false);
+  const [page, setPage] = useState<Page | null>(null);
   if (!props.attacks.length) return null;
+  const show = (next: Page) => { setPage(next); dialog.current?.showModal(); };
   return <>
+    {props.finished && <div className={styles.takeaway}>
+      <h3>Before you connect an AI assistant, ask</h3>
+      <ol>{questions.map(q => <li key={q}>{q}</li>)}</ol>
+      <button className="primary" aria-haspopup="dialog" onClick={() => show("AI practice")}>Try it: secure an AI assistant</button>
+    </div>}
     <button className={props.finished ? styles.launch : styles.inspect} aria-haspopup="dialog"
-      onClick={() => { setOpen(true); dialog.current?.showModal(); }}>
-      {props.finished ? "Inspect moves · What if? · AI practice" : "Inspect moves"}
+      onClick={() => show("Attacker moves")}>
+      {props.finished ? "Inspect moves · What if?" : "Inspect moves"}
     </button>
-    <dialog className={styles.panel} ref={dialog} aria-label="Review this run" onClose={() => setOpen(false)}>
+    <dialog className={styles.panel} ref={dialog} aria-label="Review this run" onClose={() => setPage(null)}>
       <div className={styles.top}>
         <span>{props.scenario.name} · Run review</span>
         <button onClick={() => dialog.current?.close()}>Close</button>
       </div>
-      {open && <Contents {...props} />}
+      {page && <Contents {...props} initial={page} />}
     </dialog>
   </>;
 }
 
-function Contents({ scenario, commands, attacks, finished }: Props) {
+function Contents({ scenario, commands, attacks, finished, initial }: Props & { initial: Page }) {
   const { turns, decisions } = useMemo(() => reviewRun(scenario, commands), [scenario, commands]);
-  const [page, setPage] = useState("Attacker moves");
+  const [page, setPage] = useState<Page>(initial);
   return <>
     {finished && <div className={styles.tabs} role="group" aria-label="Review tools">
-      {["Attacker moves", "What if?", "AI practice"].map(name =>
+      {pages.map(name =>
         <button key={name} aria-pressed={page === name} onClick={() => setPage(name)}>{name}</button>)}
     </div>}
     {page === "Attacker moves" && <MoveInspector turns={turns} attacks={attacks} start={finished ? 0 : turns.length - 1} />}

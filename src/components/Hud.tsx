@@ -178,13 +178,13 @@ export default function Hud({ step, setSkipped, fly, home }: Props) {
             setSkipped(true);
             picker.current?.focus();
           }} /> : !selection && <Recovery game={game} fly={id => select({type:"node",id})} />}
-          <select ref={picker} aria-label="Building or road" value={selection?.id ?? ""} onChange={e=>{
+          <select ref={picker} aria-label="Building or bridge" value={selection?.id ?? ""} onChange={e=>{
             const id = e.target.value;
             select(id ? {type: scenario.nodes.some(n=>n.id===id) ? "node" : "grant", id} : null);
           }}>
-            <option value="">Choose a building or road</option>
+            <option value="">Choose a building or bridge</option>
             <optgroup label="Buildings">{scenario.nodes.map(n=><option value={n.id} key={n.id}>{n.name}{game.compromised.includes(n.id) ? " · breach" : ""}</option>)}</optgroup>
-            <optgroup label="Roads">{scenario.grants.map(g=><option key={g.id} value={g.id}>{name(g.from)} → {name(g.to)}</option>)}</optgroup>
+            <optgroup label="Bridges">{scenario.grants.map(g=><option key={g.id} value={g.id}>{name(g.from)} → {name(g.to)}</option>)}</optgroup>
           </select>
           {road && !step && <p className="location-info">{road.scope} access · {game.grants[road.id]} · {scenario.workflows.filter(w=>w.grants.includes(road.id)).map(w=>w.name).join(", ") || "No jobs"}</p>}
           {node && <p className="location-info">
