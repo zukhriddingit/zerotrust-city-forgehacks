@@ -6,6 +6,8 @@ A single-player 3D strategy game for ForgeHacks December 2026 · AI + Cybersecur
 
 **[Play ZeroTrust City on ChatGPT Sites](https://zerotrust-city.zukhriddinfakhriddinov.chatgpt.site)**
 
+**[Watch the demo video](https://youtu.be/KCvaMScC2DE)** (2:23). Claude Haiku 5.5 chose every attacker move in it. Read the [transcript](docs/demo/transcript.md).
+
 Start with **First Breach** to protect an online shop’s customer records while keeping replies and refunds moving. **Shared Keys** asks you to spot a permission nobody needs. The incident report shows what was stolen and which jobs slowed down or stopped.
 
 ## ForgeHacks December 2026

@@ -1,0 +1,195 @@
+1
+00:00:00,710 --> 00:00:03,963
+Online shops now run on AI bots.
+
+2
+00:00:03,964 --> 00:00:05,433
+One answers customers.
+
+3
+00:00:05,434 --> 00:00:06,573
+One handles refunds.
+
+4
+00:00:06,574 --> 00:00:08,140
+One ships updates.
+
+5
+00:00:08,141 --> 00:00:11,813
+Then someone sends the support bot a fake message.
+
+6
+00:00:11,814 --> 00:00:13,043
+The bot believes it.
+
+7
+00:00:13,044 --> 00:00:15,107
+Now an attacker controls the bot.
+
+8
+00:00:15,108 --> 00:00:18,799
+And everything the bot can open, the attacker can open too.
+
+9
+00:00:19,745 --> 00:00:23,082
+ZeroTrust City is a game about stopping that.
+
+10
+00:00:23,083 --> 00:00:24,912
+You run security for the shop.
+
+11
+00:00:24,913 --> 00:00:26,366
+Here’s how it works.
+
+12
+00:00:26,932 --> 00:00:29,899
+Every building is an app the shop uses.
+
+13
+00:00:30,451 --> 00:00:32,400
+Every bridge is a permission.
+
+14
+00:00:32,401 --> 00:00:34,399
+It lets one app use another.
+
+15
+00:00:34,968 --> 00:00:37,667
+Red buildings have been hacked.
+
+16
+00:00:37,668 --> 00:00:41,232
+Red bridges show where the attacker can go next.
+
+17
+00:00:41,796 --> 00:00:43,385
+And this is what they’re after.
+
+18
+00:00:43,386 --> 00:00:47,399
+The vault that holds ten thousand customers’ records.
+
+19
+00:00:47,948 --> 00:00:52,254
+To keep score, the game shows one number: data in reach.
+
+20
+00:00:52,255 --> 00:00:56,336
+It means how much of the shop’s private data the attacker could get to.
+
+21
+00:00:56,337 --> 00:00:58,226
+Right now, that’s all of it.
+
+22
+00:00:58,227 --> 00:00:59,590
+One hundred percent.
+
+23
+00:01:00,700 --> 00:01:05,199
+To get to the vault, the attacker has to cross this bridge.
+
+24
+00:01:05,756 --> 00:01:07,825
+So we put a checkpoint on it.
+
+25
+00:01:07,826 --> 00:01:09,832
+Now a person has to approve every crossing.
+
+26
+00:01:10,398 --> 00:01:12,227
+The attacker is stuck.
+
+27
+00:01:12,228 --> 00:01:15,763
+Data in reach falls from one hundred percent to five.
+
+28
+00:01:16,773 --> 00:01:18,662
+But there’s a cost.
+
+29
+00:01:18,663 --> 00:01:22,099
+A person is slower than a bot, so customers wait longer for help.
+
+30
+00:01:22,656 --> 00:01:24,245
+That’s the challenge.
+
+31
+00:01:24,246 --> 00:01:27,199
+Keep the attacker out, and keep the shop running.
+
+32
+00:01:27,757 --> 00:01:30,186
+Next, the attacker takes a turn.
+
+33
+00:01:30,187 --> 00:01:33,866
+The bridge is guarded, so they hack the Billing Bot instead.
+
+34
+00:01:34,835 --> 00:01:39,640
+In live games, Claude Haiku chooses the attacker’s moves.
+
+35
+00:01:40,800 --> 00:01:44,088
+You can save a hacked bot in three steps.
+
+36
+00:01:44,089 --> 00:01:45,515
+Cut it off.
+
+37
+00:01:45,516 --> 00:01:46,694
+Clean it.
+
+38
+00:01:46,695 --> 00:01:47,899
+Reconnect it.
+
+39
+00:01:48,469 --> 00:01:50,898
+Save every building and you win.
+
+40
+00:01:50,899 --> 00:01:54,366
+Then a report shows what you protected, and what it cost.
+
+41
+00:01:54,911 --> 00:01:57,640
+In level two, one bridge isn’t needed for any job.
+
+42
+00:01:57,641 --> 00:01:59,278
+Can you find it?
+
+43
+00:01:59,279 --> 00:02:00,748
+It’s this one.
+
+44
+00:02:00,749 --> 00:02:03,666
+Remove it, and the whole shop still works.
+
+45
+00:02:04,230 --> 00:02:06,299
+Real life works the same way.
+
+46
+00:02:06,300 --> 00:02:09,144
+Say an AI helps you plan your classes.
+
+47
+00:02:09,145 --> 00:02:12,574
+It needs your calendar, but it doesn’t need your grades.
+
+48
+00:02:13,584 --> 00:02:15,573
+ZeroTrust City.
+
+49
+00:02:15,574 --> 00:02:19,132
+Give AI just enough access.
