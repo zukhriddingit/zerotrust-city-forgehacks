@@ -1,6 +1,6 @@
 # Demo video transcript
 
-[Watch the demo on YouTube](https://youtu.be/KCvaMScC2DE) (2:23). The same words appear as [subtitles](subtitles.srt). All attacker moves in the footage were chosen by Claude Haiku 5.5 through the hosted game.
+[Watch the demo on YouTube](https://youtu.be/1k31SPp3qtQ) (2:23). The same words appear as [subtitles](subtitles.srt). All attacker moves in the footage were chosen by Claude Haiku 5.5 through the hosted game.
 
 | Time | On screen | Narration |
 |---|---|---|
