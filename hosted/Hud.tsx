@@ -149,6 +149,7 @@ export default function Hud({ step, setSkipped, fly, home }: Props) {
           "You run security for an online shop. A fake request hijacked its AI Support Bot and Ticket Desk. Protect private records while keeping replies and refunds moving." :
           "You run security for an online shop. Its hijacked Support Bot shares a sign-in with the bot that ships software. Protect customer records and company secrets."}</p>
         <div>Red means taken over. Each bridge gives one app access to another.</div>
+        {step === 1 && <button className="primary mission" onClick={fly}>Fly to the marked bridge</button>}
       </div>
     )}
     <footer aria-live="polite">

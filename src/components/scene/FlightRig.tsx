@@ -42,8 +42,10 @@ function placeLabels(layer: HTMLDivElement, camera: PerspectiveCamera, stops: St
   for (const point of points.sort((a, b) => b.priority - a.priority || a.depth - b.depth)) {
     const { tag, y, top, w, h, depth } = point;
     // A nearby drone can share the skyline with a building. Slide its
-    // badge to one side so the player can still click the building.
-    const offsets = point.priority === 0 ? [0, -48, 48] : [0];
+    // badge to one side so the player can still click the building. On a
+    // narrow map, nudge site tags sideways before giving up on them.
+    const offsets = point.priority === 0 ? [0, -48, 48] :
+      width < 620 && point.priority < 5 ? [0, -10, 10, -20, 20, -30, 30] : [0];
     const offset = offsets.find(dx => {
       const x = point.x + dx;
       return x >= w/2 && x <= width-w/2 && !placed.some(p =>

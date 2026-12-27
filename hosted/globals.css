@@ -221,7 +221,7 @@ header {position:relative;z-index:6}
   header>div:nth-child(6) {grid-column:3}
   header>.metric {grid-column:1/3;max-width:calc(100% - 60px)}
   header>div b {font-size:14px}
-  .stage .map-tag {font-size:10px}
+  .stage .harbour .map-tag {font-size:11px;padding:3px 4px}
   .stage .fly-pin {font-size:12px;padding:4px 8px}
   .stage .flight-controls button {min-height:32px}
   main>footer {font-size:12px}
@@ -243,7 +243,8 @@ header {position:relative;z-index:6}
   .opening h2 {margin:0;font-size:23px;line-height:1.1}
   .opening p {margin:5px 0;font-size:15px;line-height:1.35}
   .opening div {color:#783127;font-size:13px;font-weight:650}
-  .opening ~ aside .briefing>h2, .opening ~ aside .briefing>h2+p {display:none}
+  .opening .mission {margin-top:9px;min-height:44px}
+  .opening ~ aside .briefing>:is(h2,h2+p,.mission) {display:none}
   main>footer {grid-template-columns:repeat(3,minmax(0,1fr))}
   footer .service {min-width:0;align-self:start;overflow-wrap:anywhere}
   .log-heading,.log-tools {flex-wrap:wrap}
